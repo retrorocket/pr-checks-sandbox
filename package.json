@@ -1,0 +1,15 @@
+{
+  "name": "pr-checks-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sandbox repository for testing GitHub PR checks (Aikido, Socket, dependency-review, etc.)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
